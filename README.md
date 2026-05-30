@@ -3,7 +3,8 @@
 A web-based application that predicts a person's age and gender from a facial image using a TensorFlow.js model. The application is hosted on Firebase, enabling real-time inference directly in the browser without the need for server-side computation.
 
 **MODEL**: ResNet34<br>
-**WEBSITE LINK**: https://age-gender-predicter.web.app
+**WEBSITE LINK**: https://age-gender-predicter.web.app<br>
+**GITHUB REPOSITORY**: https://github.com/BakshAzka/age-gender-predictor
 
 
 
@@ -38,7 +39,7 @@ age-gender-predictor/
 
 1. **Clone the Repository**:
    ```bash
-   git clone 
+   git clone https://github.com/BakshAzka/age-gender-predictor.git
    cd age-gender-predictor
    ```
 
